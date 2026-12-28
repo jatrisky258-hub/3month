@@ -1,0 +1,346 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 3 Months Jaanuuu ❤️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg,#ffe1eb,#fff0f5,#ffd1df);
+  font-family: 'Trebuchet MS', sans-serif;
+  color: #a52e58;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  overflow-x: hidden;
+}
+
+.container {
+  width: 100%;
+  max-width: 460px;
+  background: rgba(255,255,255,.88);
+  padding: 28px 22px;
+  border-radius: 28px;
+  text-align: center;
+  box-shadow: 0 12px 40px #c34d7540;
+  border: 2px solid white;
+  position: relative;
+  z-index: 2;
+}
+
+.slide {
+  display: none;
+  animation: appear .7s ease;
+}
+
+.slide.active {
+  display: block;
+}
+
+@keyframes appear {
+  from {opacity:0; transform:translateY(18px) scale(.96);}
+  to {opacity:1; transform:translateY(0) scale(1);}
+}
+
+h1 {
+  color: #d13e70;
+  font-size: 29px;
+  margin: 15px 0;
+}
+
+h2 {
+  color: #d13e70;
+  margin: 12px 0;
+}
+
+p {
+  font-size: 17px;
+  line-height: 1.7;
+  margin: 13px 0;
+}
+
+.big {
+  font-size: 85px;
+  margin: 15px 0;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  50% {transform:translateY(-10px) rotate(4deg);}
+}
+
+button {
+  border: none;
+  border-radius: 30px;
+  padding: 13px 23px;
+  margin: 10px 5px;
+  background: #e75b83;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 5px 12px #e75b8340;
+  transition: .2s;
+}
+
+button:hover {
+  transform: scale(1.07);
+  background: #c83e6b;
+}
+
+.secondary {
+  background: #f2a0b8;
+}
+
+.rose {
+  font-size: 76px;
+  animation: sway 2s infinite ease-in-out;
+}
+
+@keyframes sway {
+  50% {transform:rotate(9deg) scale(1.08);}
+}
+
+.cake {
+  font-size: 100px;
+  animation: bounce 2s infinite;
+}
+
+.note {
+  background: #fff1f5;
+  border: 2px dashed #e98ba7;
+  border-radius: 20px;
+  padding: 20px 16px;
+  margin: 18px 0;
+  text-align: left;
+}
+
+.note p {
+  font-size: 16px;
+}
+
+.small {
+  font-size: 13px;
+  color: #bd6683;
+}
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  animation: floatUp 7s linear forwards;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  font-size: 43px;
+  margin: 18px 0;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- 1: ROSE WELCOME -->
+  <div class="slide active">
+    <div class="rose">🌹</div>
+    <h1>Happy 3 Month Anniversary Jaanuuu ❤️</h1>
+    <p>
+      Aapke liye ek pyaara sa roseee...
+      <br>
+      Aao babyyyy, accept karo na 🌹🥹
+    </p>
+    <div class="big">🧸</div>
+    <p>Aapki entry ka wait kar raha tha mera chhotu teddy 💗</p>
+    <button onclick="nextSlide()">Aao meri jaan 💕</button>
+  </div>
+
+  <!-- 2: TEDDY -->
+  <div class="slide">
+    <div class="big">🧸💐</div>
+    <h1>Aapke liye babyyyy!</h1>
+    <p>
+      Ye teddy aapko ek tight hug dena chahta hai.
+      <br>
+      Aaooo, isko hug do na jaanuuu 🤗
+    </p>
+    <p>3 months of pyaar, smiles aur bohot saari masti! ❤️</p>
+    <button onclick="nextSlide()">Hug lelo jaanuuu 🤗</button>
+  </div>
+
+  <!-- 3: CAKE -->
+  <div class="slide">
+    <div class="cake">🎂</div>
+    <h1>It's Cake Cutting Timeeee! 🍰</h1>
+    <p>
+      Babyyyy aaooo, cake kaato!
+      <br>
+      Pehla piece aap khaaooo 💗
+    </p>
+    <p>Aur haan, mere liye bhi thoda sa bacha lena hehe 😚</p>
+    <button onclick="cutCake()">Cut the cakeee! 🎂</button>
+    <p id="cakeMessage" style="display:none;">
+      YAYYYYY! 🎉 Happy 3 months babyyyy!
+      <br>
+      Ab ek bite mujhe bhi khilaaooo 😋❤️
+    </p>
+    <button class="secondary" onclick="nextSlide()">Aage aao jaan 💕</button>
+  </div>
+
+  <!-- 4: CELEBRATION -->
+  <div class="slide">
+    <div class="big">🥂💗</div>
+    <h1>3 Months Together!!</h1>
+    <div class="gallery">
+      <span>🌹</span><span>🧸</span><span>💝</span>
+    </div>
+    <p>
+      Teen mahine ho gaye babyyyy...
+      <br>
+      Aur meri favourite person abhi bhi aap hi ho.
+    </p>
+    <p>
+      I want so many more months, years and forever with youuu! 🥹
+    </p>
+    <button onclick="nextSlide()">Ek special note hai 💌</button>
+  </div>
+
+  <!-- 5: LOVE NOTE -->
+  <div class="slide">
+    <div class="big">💌</div>
+    <h1>For My Jaanuuu ❤️</h1>
+
+    <div class="note">
+      <p>
+        Happy 3 month anniversary jaanuuu ❤️
+        <br><br>
+        Sbse bdiyaaa cheez jo happen hui mere is saal me wo aap ho babyyyy.
+        <br><br>
+        Hmesaa sath rehnaa babyyyyyy, me bhi saath rhungaa.
+        <br><br>
+        I loveeeeeeeeee youuu soo much babyyyyyyy.
+        Lovee you soo much babyyyyyyyy mwuahhhhhhhhhhh 😘
+        <br><br>
+        Byah to aapse hi krnaa h beteee schiii.
+        <br><br>
+        I lovee youuuuu meri jaanuuu.
+        Mwuahhhhhhhhhhhh ❤️❤️❤️
+      </p>
+    </div>
+
+    <button onclick="nextSlide()">I love you toooo? 🥺</button>
+  </div>
+
+  <!-- 6: KISSES -->
+  <div class="slide">
+    <div class="big">😘💋😘</div>
+    <h1>Kissssss Attackkkk!</h1>
+    <p>
+      Aaooo babyyyy, idhar aaooo...
+      <br>
+      Ek nahi, bohot saari kisses pending hain 😚
+    </p>
+    <p>Muahhhhhhhhhhhhhhhhh 💋</p>
+    <button onclick="nextSlide()">Last surpriseee! 🎁</button>
+  </div>
+
+  <!-- 7: FINAL -->
+  <div class="slide">
+    <div class="big">👩‍❤️‍👨</div>
+    <h1>Happy 3 Months My Loveeee! ❤️</h1>
+    <p>
+      Aap ho toh sab kuch aur pyaara lagta hai babyyyy.
+      <br>
+      Bas aise hi mera haath pakad ke rehna.
+    </p>
+    <div class="gallery">
+      <span>💍</span><span>🌹</span><span>❤️</span>
+    </div>
+    <h2>Future Mrs. Me? 🥹💍</h2>
+    <p>I loveeeee youuuuu sooo muchhhh jaanuuu!</p>
+    <button onclick="finalSurprise()">Forever with me? 💗</button>
+    <p id="forever" style="display:none;">
+      YAAAAAYYYYY! 🥹❤️
+      <br>
+      Aap aur main, hamesha hamesha.
+      <br>
+      Mwuahhhhhhhhhhh! 😘💋
+      <br>
+      LOVE YOUUUUUUUUU!
+    </p>
+  </div>
+
+</div>
+
+<script>
+let current = 0;
+const slides = document.querySelectorAll('.slide');
+
+function nextSlide() {
+  slides[current].classList.remove('active');
+  current++;
+  if (current >= slides.length) current = slides.length - 1;
+  slides[current].classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+function cutCake() {
+  document.getElementById('cakeMessage').style.display = 'block';
+  makeHearts(25);
+}
+
+function finalSurprise() {
+  document.getElementById('forever').style.display = 'block';
+  makeHearts(45);
+}
+
+function makeHearts(count) {
+  for (let i=0; i<count; i++) {
+    let h = document.createElement('div');
+    h.className = 'heart';
+    h.innerHTML = ['❤️','💕','💗','🌹','😘','✨'][Math.floor(Math.random()*6)];
+    h.style.left = Math.random()*100 + 'vw';
+    h.style.fontSize = (18+Math.random()*25) + 'px';
+    h.style.animationDuration = (4+Math.random()*4) + 's';
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),8000);
+  }
+}
+
+setInterval(()=>{
+  let h = document.createElement('div');
+  h.className = 'heart';
+  h.innerHTML = ['❤️','💕','🌸','💗'][Math.floor(Math.random()*4)];
+  h.style.left = Math.random()*100 + 'vw';
+  h.style.fontSize = '20px';
+  h.style.animationDuration = '7s';
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),8000);
+},800);
+</script>
+
+</body>
+</html>
